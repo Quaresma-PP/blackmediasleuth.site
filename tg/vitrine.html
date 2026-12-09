@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O melhor fornecedor de Recife</title>
+<style>
+:root{color-scheme:light;font-family:"DM Sans",system-ui,sans-serif;color:#361706;background:#fff}
+*{box-sizing:border-box}
+body{margin:0}
+main,footer{width:min(480px,calc(100% - 32px));margin:auto}
+main{display:grid;gap:20px;padding:28px 0}
+
+h1{font:800 min(36px,calc(min(496px,100vw - 16px) / 15.8))/1.2 system-ui,sans-serif;text-align:center;margin:0 -8px}
+h1 span{display:block;white-space:nowrap}
+h1 b{color:#a63500;font-weight:inherit}
+
+.foto{width:100%;height:auto;border-radius:16px;display:block}
+
+ul{list-style:none;padding:0;margin:0}
+li{border-top:1px solid #eaa470;padding:12px 0;display:flex;gap:12px;font-weight:600}
+li:last-child{border-bottom:1px solid #eaa470}
+li::before{content:"✓";color:#a63500;font-weight:700}
+
+a.action{display:block;width:100%;background:#b63a00;color:#fff;text-decoration:none;text-align:center;font-weight:700;border-radius:100px;padding:15px 24px}
+a.action:hover{background:#8f2b00}
+
+footer{padding:22px 0 32px;border-top:1px solid #eaa470;display:grid;gap:12px;text-align:center;color:#653415}
+</style>
+</head>
+<body>
+
+<main>
+  <h1><span>COMPRE SUA TG 15 ORIGINAL</span> <span>COM <b>O MELHOR FORNECEDOR</b></span> <span><b>DE RECIFE</b></span></h1>
+
+  <ul>
+    <li>Pagamento na entrega</li>
+    <li>Parcelamento em até 12x</li>
+    <li>Levamos até você</li>
+  </ul>
+
+  <a class="action" target="_blank" rel="noopener">Entrar em contato</a>
+
+  <img class="foto" src="imagem/s2.png" alt="Produto">
+</main>
+
+<footer>
+  <span>Atendimento em Recife, PE</span>
+  <a class="action" target="_blank" rel="noopener">Entrar em contato</a>
+</footer>
+
+<script>
+// Coloque seu WhatsApp entre as aspas, com DDI e DDD, só números. Ex: '5581999999999'
+const whatsapp = '5581992178227';
+
+if (/^[1-9][0-9]{7,14}$/.test(whatsapp)) {
+  document.querySelectorAll('a.action').forEach(b => b.href = 'https://wa.me/' + whatsapp);
+}
+</script>
+</body>
+</html>
